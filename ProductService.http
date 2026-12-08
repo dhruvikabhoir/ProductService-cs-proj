@@ -1,0 +1,17 @@
+### Get all
+GET http://localhost:5000/api/products
+
+### Get one
+GET http://localhost:5000/api/products/1
+
+### Add product
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{ "name": "Headphones", "price": 1499, "stock": 15 }
+
+### Place order
+POST http://localhost:5000/api/products/order
+Content-Type: application/json
+
+{ "productId": 1, "qty": 5 }
